@@ -1,0 +1,21 @@
+name: khairat
+description: شركة خيرات الشمال
+publish_to: none
+version: 3.0.0+3
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+  url_launcher: ^6.3.1
+  http: ^1.2.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/splash.jpg
